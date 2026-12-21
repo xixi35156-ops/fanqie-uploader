@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">番茄上传助手</string>
+    <string name="accessibility_service_label">番茄小说批量上传助手 - 界面辅助</string>
+    <string name="accessibility_service_description">仅在你主动启动批量保存草稿任务时，协助在「番茄作家助手」中定位章节标题、正文输入框与“保存草稿”按钮。不会读取密码、验证码或发送数据至任何第三方服务器。</string>
+</resources>
