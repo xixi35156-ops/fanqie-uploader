@@ -2,6 +2,14 @@
 
 面向 Android 手机（兼容 Android 8.0 ~ Android 16，`minSdk = 26`，`targetSdk = 35`）的独立原生 Kotlin + Jetpack Compose 应用。**无需 Root、无需长期连接电脑、无需付费服务器**，帮助作者在手机上将整本小说批量保存至番茄作家后台的**草稿箱**。
 
+## 立即下载 APK（v1.0.0）
+
+- **[前往 v1.0.0 发布页](https://github.com/xixi35156-ops/fanqie-uploader/releases/tag/v1.0.0)**
+- **[下载 Debug 版 APK（约 16.2 MB，推荐首次安装测试）](https://github.com/xixi35156-ops/fanqie-uploader/releases/download/v1.0.0/FanqieUploader-debug.apk)**
+- **[下载 Release 版 APK（约 1.3 MB，精简压缩版，debug 签名可直接安装）](https://github.com/xixi35156-ops/fanqie-uploader/releases/download/v1.0.0/FanqieUploader-release.apk)**
+
+> **说明**：发布页直链公开可下载，无需登录 GitHub。首次安装及 Android 16 受限制设置授权请查看 [云端构建与安装教程](docs/BUILD_AND_INSTALL.md)，隐私与合规说明请查看 [使用说明与安全声明](docs/USER_GUIDE.md)。
+
 ## 1. 功能清单与验证状态
 
 | 模块 | 状态 | 说明 |
@@ -20,9 +28,9 @@
 | 安全护栏 | 已实现 | 仅保存草稿、硬拦截发布/审核按钮、遇登录/验证码/未知弹窗暂停、AI 创作声明由用户如实选择 |
 | 悬浮控制面板 | 已实现（待真机验证） | 前台服务 + 可拖动悬浮胶囊（暂停/继续/停止）+ Android 13+ 通知提醒 |
 | 原始文件保护与备份 | 已实现 | 导入时只读备份原文件至私有 `backups/` 目录；支持日志导出与无障碍节点快照导出 |
-| JVM 单元测试 | 已编写 | `app/src/test/java/com/fanqie/uploader/ChapterParserTest.kt`（需在 JDK/Gradle 环境执行） |
+| JVM 单元测试 | 已通过（CI） | `app/src/test/java/com/fanqie/uploader/ChapterParserTest.kt` 已在 GitHub Actions 云端执行通过 |
 | 静态代码与模拟小说验证 | 已通过 | 见 `tests/verify_project.py` 运行结果 |
-| APK 真机安装与实测 | **待云端编译与真机验证** | 当前手机 Ubuntu proot 环境为 `aarch64` 且无预装 JDK/Android SDK，已提供 GitHub Actions 一键云端编译 |
+| APK 真机安装与实测 | **已云端编译（待真机验证）** | GitHub Actions 已成功产出 `debug` 与 `release` APK 并发布至 [v1.0.0 Release](https://github.com/xixi35156-ops/fanqie-uploader/releases/tag/v1.0.0) |
 
 ## 2. 为什么提供「官方网页辅助 + 无障碍辅助」双模式？
 
